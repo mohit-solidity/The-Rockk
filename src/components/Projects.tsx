@@ -25,7 +25,7 @@ const projectsData = [
         desc: "Working as a community manger and helps in plans some growing strategy",
         impact: "Managed player communication, optimized engagement flows, and contributed to sustainable user growth.",
         twitter: "https://x.com/rakebitcom",
-        image: "https://pbs.twimg.com/profile_images/2011114712390381573/urzevaQV_400x400.png",
+        image: "https://pbs.twimg.com/profile_images/2127647153921081344/SDAkeqAS_400x400.jpg",
     },
     {
         name: "BetU",
